@@ -1,0 +1,6 @@
+{
+  "name": "Vector World",
+  "description": "Vector illustration studio with hierarchical layer management, Bezier pen and node tools, shape builder, mesh gradients, blend modes, and mobile touch support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
